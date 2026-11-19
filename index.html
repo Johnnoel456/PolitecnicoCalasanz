@@ -1,20 +1,22 @@
-
 <!doctype html>
 <html lang="es">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>Politécnico Calasanz</title>
+
 		<style>
 			* {
 				margin: 0;
 				padding: 0;
 				box-sizing: border-box;
 			}
+
 			html {
 				scroll-behavior: smooth;
 				scroll-padding-top: 20px;
 			}
+
 			body {
 				font-family: Arial, sans-serif;
 				background-color: #f5f8fc;
@@ -28,15 +30,19 @@
 				display: flex;
 				align-items: center;
 				justify-content: space-between;
-				padding: 15px 5%;
-				gap: 20px;
+				padding: 15px 4%;
+				gap: 25px;
+				flex-wrap: wrap;
 				box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 			}
+
 			.logo-area {
 				display: flex;
 				align-items: center;
 				gap: 20px;
+				flex-shrink: 0;
 			}
+
 			.logo {
 				width: 110px;
 				height: 110px;
@@ -52,11 +58,13 @@
 				overflow: hidden;
 				flex-shrink: 0;
 			}
+
 			.logo img {
 				width: 70px;
 				height: 70px;
 				object-fit: contain;
 			}
+
 			.nombre-colegio {
 				font-size: 30px;
 				font-weight: bold;
@@ -66,49 +74,59 @@
 			/* MENÚ */
 			nav {
 				display: flex;
-				gap: 10px;
+				gap: 8px;
 				flex-wrap: wrap;
 				justify-content: center;
+				align-items: center;
+				flex: 1;
 			}
+
 			nav a {
 				display: inline-block;
 				text-decoration: none;
 				color: #124b87;
 				background-color: #dceafa;
-				padding: 15px 18px;
-				border-radius: 12px;
+				padding: 11px 13px;
+				border-radius: 8px;
+				font-size: 13px;
 				font-weight: bold;
+				white-space: nowrap;
 				transition: 0.3s;
 			}
+
 			nav a:hover {
 				background-color: #124b87;
 				color: white;
-				transform: translateY(-3px);
+				transform: translateY(-2px);
 			}
 
-			/* CARRUSEL ORIGINAL */
+			/* CARRUSEL */
 			.carrusel {
 				width: 100%;
 				height: 420px;
 				overflow: hidden;
 				position: relative;
 			}
+
 			.slides {
 				display: flex;
 				width: 300%;
 				height: 100%;
 				animation: mover 15s infinite;
 			}
+
 			.slide {
 				width: 33.333%;
 				height: 100%;
 				position: relative;
 			}
+
 			.slide img {
 				width: 100%;
 				height: 100%;
 				object-fit: cover;
 			}
+
 			.texto-slide {
 				position: absolute;
 				top: 50%;
@@ -119,16 +137,23 @@
 				font-weight: bold;
 				text-shadow: 2px 3px 8px black;
 			}
+
 			@keyframes mover {
-				0%, 28% {
+				0%,
+				28% {
 					transform: translateX(0);
 				}
-				33%, 61% {
+
+				33%,
+				61% {
 					transform: translateX(-33.333%);
 				}
-				66%, 94% {
+
+				66%,
+				94% {
 					transform: translateX(-66.666%);
 				}
+
 				100% {
 					transform: translateX(0);
 				}
@@ -138,12 +163,14 @@
 			.seccion {
 				padding: 40px 6%;
 			}
+
 			.titulo {
 				text-align: center;
 				font-size: 30px;
 				margin-bottom: 30px;
 				color: #124b87;
 			}
+
 			.intro {
 				text-align: center;
 				max-width: 800px;
@@ -158,6 +185,7 @@
 				padding: 60px 6%;
 				margin-top: 20px;
 			}
+
 			.valores {
 				display: grid;
 				grid-template-columns: repeat(3, 1fr);
@@ -165,6 +193,7 @@
 				max-width: 1200px;
 				margin: auto;
 			}
+
 			.valor {
 				background-color: #f5f8fc;
 				border-radius: 15px;
@@ -174,15 +203,18 @@
 				border-top: 5px solid #124b87;
 				transition: 0.3s;
 			}
+
 			.valor:hover {
 				transform: translateY(-7px);
 				box-shadow: 0 8px 20px rgba(18, 75, 135, 0.2);
 			}
+
 			.valor h3 {
 				font-size: 24px;
 				margin-bottom: 15px;
 				color: #124b87;
 			}
+
 			.valor p {
 				font-size: 16px;
 				line-height: 1.6;
@@ -195,6 +227,7 @@
 				grid-template-columns: repeat(3, 1fr);
 				gap: 25px;
 			}
+
 			.video {
 				width: 100%;
 				height: 230px;
@@ -209,6 +242,7 @@
 				grid-template-columns: repeat(3, 1fr);
 				gap: 25px;
 			}
+
 			.tarjeta {
 				background-color: white;
 				border-radius: 15px;
@@ -219,15 +253,18 @@
 				transition: 0.3s;
 				box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 			}
+
 			.tarjeta:hover {
 				transform: translateY(-7px);
 				border-color: #1976d2;
 				box-shadow: 0 8px 20px rgba(25, 118, 210, 0.25);
 			}
+
 			.tarjeta.seleccionada {
 				border-color: #124b87;
 				background-color: #e7f1ff;
 			}
+
 			.tarjeta img {
 				width: 100%;
 				height: 150px;
@@ -235,16 +272,19 @@
 				border-radius: 10px;
 				margin-bottom: 15px;
 			}
+
 			.tarjeta h3 {
 				font-size: 20px;
 				color: #124b87;
 				margin-bottom: 10px;
 			}
+
 			.tarjeta p {
 				color: #34495e;
 				line-height: 1.55;
 				margin-bottom: 15px;
 			}
+
 			.boton {
 				display: inline-block;
 				text-decoration: none;
@@ -258,26 +298,57 @@
 				cursor: pointer;
 				font-size: 15px;
 			}
+
 			.boton:hover {
 				background: #124b87;
 				color: white;
 				transform: translateY(-2px);
 			}
+
 			.boton.principal {
 				background: #124b87;
 				color: white;
 			}
+
 			.boton.principal:hover {
 				background: #0b315b;
 			}
+
 			.fondo-azul {
 				background: #eaf2fc;
 			}
+
 			.nota {
 				font-size: 13px;
 				color: #596777;
 				margin-top: 18px;
 				text-align: center;
+			}
+
+			/* CENTRO OPERATIVO DEL SISTEMA */
+			.cos-tarjetas {
+				display: grid;
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+				gap: 30px;
+				max-width: 900px;
+				margin: 0 auto;
+			}
+
+			.cos-tarjetas .tarjeta {
+				width: 100%;
+				min-height: 250px;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: center;
+			}
+
+			.cos-tarjetas .tarjeta p {
+				max-width: 350px;
+			}
+
+			.cos-tarjetas .boton {
+				margin-top: 5px;
 			}
 
 			/* PIE DE PÁGINA */
@@ -288,19 +359,23 @@
 				padding: 35px 20px 0;
 				margin-top: 40px;
 			}
+
 			.footer h3 {
 				font-size: 20px;
 				margin-bottom: 10px;
 			}
+
 			.footer p {
 				color: #dceafa;
 				font-size: 14px;
 				margin-bottom: 25px;
 			}
+
 			.footer h4 {
 				font-size: 16px;
 				margin-bottom: 18px;
 			}
+
 			.redes-sociales {
 				display: flex;
 				justify-content: center;
@@ -309,6 +384,7 @@
 				gap: 15px;
 				padding-bottom: 28px;
 			}
+
 			.redes-sociales a {
 				display: flex;
 				align-items: center;
@@ -321,15 +397,18 @@
 				font-size: 14px;
 				transition: 0.3s;
 			}
+
 			.redes-sociales a:hover {
 				background: #dceafa;
 				color: #123b68;
 				transform: translateY(-3px);
 			}
+
 			.icono-red {
 				font-size: 22px;
 				font-weight: bold;
 			}
+
 			.footer-final {
 				border-top: 1px solid #ffffff30;
 				padding: 17px 10px;
@@ -338,63 +417,91 @@
 			}
 
 			/* RESPONSIVE */
-			@media (max-width: 900px) {
+			@media (max-width: 1100px) {
 				header {
-					height: auto;
 					flex-direction: column;
-					gap: 20px;
+					gap: 18px;
 				}
+
+				nav {
+					width: 100%;
+				}
+			}
+
+			@media (max-width: 900px) {
 				.nombre-colegio {
 					font-size: 26px;
 				}
-				nav {
-					flex-wrap: wrap;
-					justify-content: center;
-				}
+
 				.videos {
 					grid-template-columns: 1fr 1fr;
 				}
+
 				.tarjetas,
 				.valores {
 					grid-template-columns: repeat(2, 1fr);
 				}
 			}
+
 			@media (max-width: 600px) {
+				header {
+					padding: 15px;
+				}
+
 				.logo-area {
 					gap: 10px;
 				}
+
 				.logo {
 					width: 65px;
 					height: 65px;
 				}
+
 				.logo img {
 					width: 48px;
 					height: 48px;
 				}
+
 				.nombre-colegio {
 					font-size: 19px;
 				}
+
+				nav {
+					width: 100%;
+					gap: 8px;
+				}
+
+				nav a {
+					font-size: 12px;
+					padding: 9px 11px;
+				}
+
 				.carrusel {
 					height: 300px;
 				}
+
 				.texto-slide {
 					font-size: 30px;
 				}
+
 				.videos,
 				.tarjetas,
 				.valores {
 					grid-template-columns: 1fr;
 				}
+
+				.cos-tarjetas {
+					grid-template-columns: 1fr;
+					max-width: 450px;
+				}
+
 				.seccion,
 				.nosotros {
 					padding: 40px 5%;
 				}
+
 				.titulo {
 					font-size: 26px;
-				}
-				nav a {
-					padding: 10px 12px;
-					font-size: 14px;
 				}
 			}
 		</style>
@@ -407,11 +514,12 @@
 				<div class="logo">
 					<img src="logo.jpg" alt="Logo del Politécnico Calasanz" />
 				</div>
+
 				<div class="nombre-colegio">POLITÉCNICO CALASANZ</div>
 			</div>
 
 			<nav>
-				<a href="#inicio" class="activo">Inicio</a>
+				<a href="#inicio">Inicio</a>
 				<a href="#nosotros">Nosotros</a>
 				<a href="#clubes">Clubes</a>
 				<a href="#admisiones">Admisiones</a>
@@ -428,19 +536,27 @@
 				<div class="slide">
 					<img src="foto-carrusel.jpeg" alt="Politécnico Calasanz" />
 					<div class="texto-slide">
-						Bienvenidos al<br />Politécnico Calasanz
+						Bienvenidos al
+						<br />
+						Politécnico Calasanz
 					</div>
 				</div>
+
 				<div class="slide">
 					<img src="foto2.jpeg" alt="Estudiantes del Politécnico" />
 					<div class="texto-slide">
-						Juntos construimos<br />grandes sueños
+						Juntos construimos
+						<br />
+						grandes sueños
 					</div>
 				</div>
+
 				<div class="slide">
 					<img src="foto3.jpeg" alt="Estudiantes" />
 					<div class="texto-slide">
-						Calasanz<br />es futuro
+						Calasanz
+						<br />
+						es futuro
 					</div>
 				</div>
 			</div>
@@ -449,6 +565,7 @@
 		<!-- VIDEOS -->
 		<section class="seccion">
 			<h2 class="titulo">Conoce nuestro Politécnico</h2>
+
 			<div class="videos">
 				<iframe
 					class="video"
@@ -456,12 +573,14 @@
 					title="Video de YouTube"
 					allowfullscreen
 				></iframe>
+
 				<iframe
 					class="video"
 					src="https://www.youtube.com/embed/oy37_ZfK1jE"
 					title="Video de YouTube"
 					allowfullscreen
 				></iframe>
+
 				<iframe
 					class="video"
 					src="https://www.youtube.com/embed/rhqmGFcLAuM"
@@ -474,6 +593,7 @@
 		<!-- NOSOTROS -->
 		<section class="nosotros" id="nosotros">
 			<h2 class="titulo">Sobre Nosotros</h2>
+
 			<div class="valores">
 				<div class="valor">
 					<h3>Misión</h3>
@@ -483,6 +603,7 @@
 						sociedad y contribuir positivamente a su comunidad.
 					</p>
 				</div>
+
 				<div class="valor">
 					<h3>Visión</h3>
 					<p>
@@ -492,6 +613,7 @@
 						sociedad.
 					</p>
 				</div>
+
 				<div class="valor">
 					<h3>Valores Institucionales</h3>
 					<p>
@@ -506,10 +628,12 @@
 		<!-- CLUBES DEPORTIVOS -->
 		<section class="seccion" id="clubes">
 			<h2 class="titulo">Clubes deportivos</h2>
+
 			<p class="intro">
 				Conoce los clubes deportivos de nuestra escuela y las actividades en las
 				que puedes participar.
 			</p>
+
 			<div class="tarjetas">
 				<article class="tarjeta">
 					<img src="voley.png" alt="Club de voleibol" />
@@ -520,6 +644,7 @@
 					</p>
 					<a class="boton" href="login.html">Más información</a>
 				</article>
+
 				<article class="tarjeta">
 					<img src="basket.png" alt="Club de baloncesto" />
 					<h3>Baloncesto</h3>
@@ -529,6 +654,7 @@
 					</p>
 					<a class="boton" href="login.html">Más información</a>
 				</article>
+
 				<article class="tarjeta">
 					<img src="futbol.png" alt="Club de fútbol" />
 					<h3>Fútbol</h3>
@@ -539,6 +665,7 @@
 					<a class="boton" href="login.html">Más información</a>
 				</article>
 			</div>
+
 			<p class="nota">
 				Puedes reemplazar las imágenes de ejemplo por fotografías de los clubes
 				de la escuela.
@@ -548,10 +675,12 @@
 		<!-- ADMISIONES Y SEDUCA -->
 		<section class="seccion fondo-azul" id="admisiones">
 			<h2 class="titulo">Admisiones</h2>
+
 			<p class="intro">
 				Realiza una solicitud de admisión o entra a las plataformas que utiliza
 				el colegio.
 			</p>
+
 			<div class="tarjetas">
 				<article class="tarjeta">
 					<h3>Solicitud de admisión</h3>
@@ -560,30 +689,27 @@
 						Solicitar admisión
 					</a>
 				</article>
+
 				<article class="tarjeta">
 					<h3>Seduca Padres</h3>
 					<p>
 						Acceso para madres, padres y tutores a la plataforma utilizada por
 						el centro.
 					</p>
-					<a
-						class="boton"
-						href="https://gseducativas.com/es/inicio-de-sesion/"
-					>
+					<a class="boton" href="https://gseducativas.com/es/inicio-de-sesion/">
 						Entrar a Seduca Padres
 					</a>
 				</article>
+
 				<article class="tarjeta">
 					<h3>Seduca Estudiantes</h3>
 					<p>Acceso para estudiantes a la plataforma académica del colegio.</p>
-					<a
-						class="boton"
-						href="https://gseducativas.com/es/inicio-de-sesion/"
-					>
+					<a class="boton" href="https://gseducativas.com/es/inicio-de-sesion/">
 						Entrar a Seduca Estudiantes
 					</a>
 				</article>
 			</div>
+
 			<p class="nota">
 				Los enlaces de Seduca deben sustituirse por las direcciones oficiales
 				que utiliza el colegio.
@@ -593,10 +719,12 @@
 		<!-- EXPERIENCIAS DE EGRESADOS -->
 		<section class="seccion" id="egresados">
 			<h2 class="titulo">Experiencias de nuestros egresados</h2>
+
 			<p class="intro">
 				Una mirada a los recuerdos y aprendizajes que forman parte de la vida
 				escolar.
 			</p>
+
 			<div class="tarjetas">
 				<article class="tarjeta">
 					<h3>Formación para el futuro</h3>
@@ -606,6 +734,7 @@
 					</p>
 					<strong>— Testimonio de ejemplo</strong>
 				</article>
+
 				<article class="tarjeta">
 					<h3>Aprendizaje y compañerismo</h3>
 					<p>
@@ -614,6 +743,7 @@
 					</p>
 					<strong>— Testimonio de ejemplo</strong>
 				</article>
+
 				<article class="tarjeta">
 					<h3>Recuerdos que motivan</h3>
 					<p>
@@ -623,6 +753,7 @@
 					<strong>— Testimonio de ejemplo</strong>
 				</article>
 			</div>
+
 			<p class="nota">
 				Los testimonios son ejemplos de diseño; cámbialos por experiencias
 				reales con autorización de los egresados.
@@ -632,6 +763,7 @@
 		<!-- PAGOS -->
 		<section class="seccion fondo-azul" id="pagos">
 			<h2 class="titulo">Pago de colegiatura</h2>
+
 			<div class="tarjetas">
 				<article
 					class="tarjeta"
@@ -648,7 +780,9 @@
 						demostración permite ver el diseño para pagos con tarjeta de crédito
 						o débito.
 					</p>
+
 					<a class="boton principal" href="pago-colegiatura.html">Ir a pagos</a>
+
 					<p class="nota">
 						Los pagos reales requieren una pasarela de pago segura autorizada
 						por el colegio.
@@ -660,13 +794,14 @@
 		<!-- CENTRO OPERATIVO DEL SISTEMA -->
 		<section class="seccion fondo-azul" id="cos">
 			<h2 class="titulo">Centro Operativo del Sistema</h2>
+
 			<p class="intro">
 				COS - Escuela Calasanz. Accede a los servicios de formación profesional
 				del INFOTEP y conoce las oportunidades disponibles para continuar
 				desarrollando tus conocimientos y habilidades.
 			</p>
 
-			<div class="tarjetas">
+			<div class="cos-tarjetas">
 				<article class="tarjeta">
 					<h3>Oferta académica</h3>
 					<p>
@@ -674,6 +809,7 @@
 						de solicitud de servicios para conocer las opciones de capacitación
 						disponibles.
 					</p>
+
 					<a
 						class="boton principal"
 						href="https://infotep.gob.do/ofertas-2026/formulario-solicitud-de-servicios/"
@@ -690,6 +826,7 @@
 						Ingresa a la plataforma INFOTEP Virtual y conoce los cursos
 						disponibles para capacitarte desde cualquier lugar.
 					</p>
+
 					<a
 						class="boton principal"
 						href="https://www.infotepvirtual.com/"
@@ -705,6 +842,7 @@
 		<!-- PIE DE PÁGINA -->
 		<footer class="footer">
 			<h3>POLITÉCNICO CALASANZ</h3>
+
 			<p>Formando jóvenes con valores y conocimientos para el futuro.</p>
 
 			<h4>Síguenos en nuestras redes sociales</h4>
