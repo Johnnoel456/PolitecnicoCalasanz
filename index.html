@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="es">
 	<head>
@@ -19,6 +20,7 @@
 				background-color: #f5f8fc;
 				color: #123b68;
 			}
+
 			/* ENCABEZADO */
 			header {
 				background-color: white;
@@ -60,6 +62,7 @@
 				font-weight: bold;
 				color: #124b87;
 			}
+
 			/* MENÚ */
 			nav {
 				display: flex;
@@ -82,6 +85,7 @@
 				color: white;
 				transform: translateY(-3px);
 			}
+
 			/* CARRUSEL ORIGINAL */
 			.carrusel {
 				width: 100%;
@@ -116,22 +120,20 @@
 				text-shadow: 2px 3px 8px black;
 			}
 			@keyframes mover {
-				0%,
-				28% {
+				0%, 28% {
 					transform: translateX(0);
 				}
-				33%,
-				61% {
+				33%, 61% {
 					transform: translateX(-33.333%);
 				}
-				66%,
-				94% {
+				66%, 94% {
 					transform: translateX(-66.666%);
 				}
 				100% {
 					transform: translateX(0);
 				}
 			}
+
 			/* SECCIONES */
 			.seccion {
 				padding: 40px 6%;
@@ -149,6 +151,7 @@
 				line-height: 1.6;
 				color: #40546a;
 			}
+
 			/* NOSOTROS */
 			.nosotros {
 				background-color: white;
@@ -185,6 +188,7 @@
 				line-height: 1.6;
 				color: #333;
 			}
+
 			/* VIDEOS */
 			.videos {
 				display: grid;
@@ -198,7 +202,8 @@
 				border-radius: 15px;
 				box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 			}
-			/* TARJETAS: se conserva el estilo original */
+
+			/* TARJETAS */
 			.tarjetas {
 				display: grid;
 				grid-template-columns: repeat(3, 1fr);
@@ -276,7 +281,6 @@
 			}
 
 			/* PIE DE PÁGINA */
-
 			.footer {
 				background: #123b68;
 				color: white;
@@ -284,23 +288,19 @@
 				padding: 35px 20px 0;
 				margin-top: 40px;
 			}
-
 			.footer h3 {
 				font-size: 20px;
 				margin-bottom: 10px;
 			}
-
 			.footer p {
 				color: #dceafa;
 				font-size: 14px;
 				margin-bottom: 25px;
 			}
-
 			.footer h4 {
 				font-size: 16px;
 				margin-bottom: 18px;
 			}
-
 			.redes-sociales {
 				display: flex;
 				justify-content: center;
@@ -309,7 +309,6 @@
 				gap: 15px;
 				padding-bottom: 28px;
 			}
-
 			.redes-sociales a {
 				display: flex;
 				align-items: center;
@@ -322,18 +321,15 @@
 				font-size: 14px;
 				transition: 0.3s;
 			}
-
 			.redes-sociales a:hover {
 				background: #dceafa;
 				color: #123b68;
 				transform: translateY(-3px);
 			}
-
 			.icono-red {
 				font-size: 22px;
 				font-weight: bold;
 			}
-
 			.footer-final {
 				border-top: 1px solid #ffffff30;
 				padding: 17px 10px;
@@ -341,14 +337,6 @@
 				font-size: 12px;
 			}
 
-			footer {
-				margin-top: 30px;
-				background-color: #123b68;
-				color: white;
-				text-align: center;
-				padding: 25px;
-				font-size: 16px;
-			}
 			/* RESPONSIVE */
 			@media (max-width: 900px) {
 				header {
@@ -411,8 +399,9 @@
 			}
 		</style>
 	</head>
+
 	<body>
-		<!-- ENCABEZADO: se mantiene el diseño original -->
+		<!-- ENCABEZADO -->
 		<header>
 			<div class="logo-area">
 				<div class="logo">
@@ -420,6 +409,7 @@
 				</div>
 				<div class="nombre-colegio">POLITÉCNICO CALASANZ</div>
 			</div>
+
 			<nav>
 				<a href="#inicio" class="activo">Inicio</a>
 				<a href="#nosotros">Nosotros</a>
@@ -427,39 +417,36 @@
 				<a href="#admisiones">Admisiones</a>
 				<a href="#egresados">Egresados</a>
 				<a href="#pagos">Pagos</a>
+				<a href="#cos">Centro Operativo COS</a>
 				<a href="login.html">Iniciar sesión</a>
 			</nav>
 		</header>
-		<!-- CARRUSEL ORIGINAL -->
+
+		<!-- CARRUSEL -->
 		<section class="carrusel" id="inicio">
 			<div class="slides">
 				<div class="slide">
 					<img src="foto-carrusel.jpeg" alt="Politécnico Calasanz" />
 					<div class="texto-slide">
-						Bienvenidos al
-						<br />
-						Politécnico Calasanz
+						Bienvenidos al<br />Politécnico Calasanz
 					</div>
 				</div>
 				<div class="slide">
 					<img src="foto2.jpeg" alt="Estudiantes del Politécnico" />
 					<div class="texto-slide">
-						Juntos construimos
-						<br />
-						grandes sueños
+						Juntos construimos<br />grandes sueños
 					</div>
 				</div>
 				<div class="slide">
 					<img src="foto3.jpeg" alt="Estudiantes" />
 					<div class="texto-slide">
-						Calasanz
-						<br />
-						es futuro
+						Calasanz<br />es futuro
 					</div>
 				</div>
 			</div>
 		</section>
-		<!-- VIDEOS ORIGINALES -->
+
+		<!-- VIDEOS -->
 		<section class="seccion">
 			<h2 class="titulo">Conoce nuestro Politécnico</h2>
 			<div class="videos">
@@ -483,7 +470,8 @@
 				></iframe>
 			</div>
 		</section>
-		<!-- NOSOTROS ORIGINAL -->
+
+		<!-- NOSOTROS -->
 		<section class="nosotros" id="nosotros">
 			<h2 class="titulo">Sobre Nosotros</h2>
 			<div class="valores">
@@ -514,7 +502,8 @@
 				</div>
 			</div>
 		</section>
-		<!-- NUEVA SECCIÓN: CLUBES DEPORTIVOS -->
+
+		<!-- CLUBES DEPORTIVOS -->
 		<section class="seccion" id="clubes">
 			<h2 class="titulo">Clubes deportivos</h2>
 			<p class="intro">
@@ -555,7 +544,8 @@
 				de la escuela.
 			</p>
 		</section>
-		<!-- NUEVA SECCIÓN: ADMISIONES Y SEDUCA -->
+
+		<!-- ADMISIONES Y SEDUCA -->
 		<section class="seccion fondo-azul" id="admisiones">
 			<h2 class="titulo">Admisiones</h2>
 			<p class="intro">
@@ -576,14 +566,20 @@
 						Acceso para madres, padres y tutores a la plataforma utilizada por
 						el centro.
 					</p>
-					<a class="boton" href="https://gseducativas.com/es/inicio-de-sesion/">
+					<a
+						class="boton"
+						href="https://gseducativas.com/es/inicio-de-sesion/"
+					>
 						Entrar a Seduca Padres
 					</a>
 				</article>
 				<article class="tarjeta">
 					<h3>Seduca Estudiantes</h3>
 					<p>Acceso para estudiantes a la plataforma académica del colegio.</p>
-					<a class="boton" href="https://gseducativas.com/es/inicio-de-sesion/">
+					<a
+						class="boton"
+						href="https://gseducativas.com/es/inicio-de-sesion/"
+					>
 						Entrar a Seduca Estudiantes
 					</a>
 				</article>
@@ -593,7 +589,8 @@
 				que utiliza el colegio.
 			</p>
 		</section>
-		<!-- NUEVA SECCIÓN: EXPERIENCIAS DE EGRESADOS -->
+
+		<!-- EXPERIENCIAS DE EGRESADOS -->
 		<section class="seccion" id="egresados">
 			<h2 class="titulo">Experiencias de nuestros egresados</h2>
 			<p class="intro">
@@ -631,7 +628,8 @@
 				reales con autorización de los egresados.
 			</p>
 		</section>
-		<!-- NUEVA SECCIÓN: PAGOS -->
+
+		<!-- PAGOS -->
 		<section class="seccion fondo-azul" id="pagos">
 			<h2 class="titulo">Pago de colegiatura</h2>
 			<div class="tarjetas">
@@ -658,8 +656,53 @@
 				</article>
 			</div>
 		</section>
-		<!-- PIE DE PÁGINA ORIGINAL -->
 
+		<!-- CENTRO OPERATIVO DEL SISTEMA -->
+		<section class="seccion fondo-azul" id="cos">
+			<h2 class="titulo">Centro Operativo del Sistema</h2>
+			<p class="intro">
+				COS - Escuela Calasanz. Accede a los servicios de formación profesional
+				del INFOTEP y conoce las oportunidades disponibles para continuar
+				desarrollando tus conocimientos y habilidades.
+			</p>
+
+			<div class="tarjetas">
+				<article class="tarjeta">
+					<h3>Oferta académica</h3>
+					<p>
+						Consulta el portafolio de cursos del INFOTEP y accede al formulario
+						de solicitud de servicios para conocer las opciones de capacitación
+						disponibles.
+					</p>
+					<a
+						class="boton principal"
+						href="https://infotep.gob.do/ofertas-2026/formulario-solicitud-de-servicios/"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Consultar oferta académica
+					</a>
+				</article>
+
+				<article class="tarjeta">
+					<h3>Oferta formativa</h3>
+					<p>
+						Ingresa a la plataforma INFOTEP Virtual y conoce los cursos
+						disponibles para capacitarte desde cualquier lugar.
+					</p>
+					<a
+						class="boton principal"
+						href="https://www.infotepvirtual.com/"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Acceder a INFOTEP Virtual
+					</a>
+				</article>
+			</div>
+		</section>
+
+		<!-- PIE DE PÁGINA -->
 		<footer class="footer">
 			<h3>POLITÉCNICO CALASANZ</h3>
 			<p>Formando jóvenes con valores y conocimientos para el futuro.</p>
@@ -686,7 +729,6 @@
 					<span class="icono-red">f</span>
 					Facebook
 				</a>
-				
 			</div>
 
 			<div class="footer-final">
